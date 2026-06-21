@@ -1,0 +1,46 @@
+#inner {
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 20%;
+    margin: 0.8rem;
+}
+
+.row1 {
+    display: flex;
+
+}
+
+.row2 {
+    display: flex;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    /* Keeps your elements stacked vertically */
+    justify-content: center;
+    /* Centers content vertically (top to bottom) */
+    align-items: center;
+    /* Centers content horizontally (left to right) */
+    min-height: 100vh;
+    /* Forces the body to take full screen height */
+    margin: 0;
+    /* Removes default browser spacing */
+}
+
+.red {
+    background-color: brown;
+}
+
+.yellow {
+    background-color: rgb(134, 134, 50);
+}
+
+.purple {
+    background-color: rgb(86, 32, 86);
+}
+
+.green {
+    background-color: aquamarine;
+}
